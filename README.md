@@ -1,41 +1,118 @@
-# 💫 About Me:
+<div align="center">
 
-- 🔭 I’m currently working on **FULL STACK PROJECTS**
+# Hi there, I'm Aravindhan B 👋
 
-- 🌱 I’m currently learning **Full stack developer =>(MERN STACK)😎**
+### Data Analyst · Marketing BI · Technical SEO & AEO/GEO
 
-- 💬 Ask me about **React.js, NODE.JS ,MangoDB, Mysql, Express.js🎉🎉**
+*MBA in Business Analytics (89%) with 2+ years turning marketing, web, and inquiry funnel data into Power BI & Tableau KPI dashboards, SQL reporting workflows, and measurable organic growth.*
 
-- 📫 How to reach me **aravindbala101@gmail.com**
+<p>
+  <a href="https://aravindhan-portfolio-b.netlify.app/">
+    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Site-2563EB?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/aravindhan-b-08a126220">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:aravindbala101@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-- ⚡ Fun fact  **curious in technology**
+<p>
+  <a href="https://www.canva.com/d/P83DTEgaCJjLgD3">
+    <img src="https://img.shields.io/badge/Resume-Data_Analyst_(SQL_%7C_Power_BI_%7C_Tableau)-0F172A?style=flat-square" alt="Data Analyst Resume" />
+  </a>
+  <a href="https://www.canva.com/d/xizSN3kwuLt8p0u">
+    <img src="https://img.shields.io/badge/Resume-Technical_SEO_%26_AEO%2FGEO-059669?style=flat-square" alt="SEO Resume" />
+  </a>
+  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%7C_Bengaluru_%7C_Chennai-16A34A?style=flat-square" alt="Open to Work" />
+</p>
 
-<img style="width:100%; object-fit:cover" src="https://camo.githubusercontent.com/61491d59e71fec5c794945fed916a4a682b6c0404fc31f30b08a0d919c558404/68747470733a2f2f696d616765732e73717561726573706163652d63646e2e636f6d2f636f6e74656e742f76312f3537363966633430316236333162616231616464623261622f313534313538303631313632342d5445363451474b524a4738535741495553374e532f6b6531375a77644742546f6464493870446d34386b506f73776c7a6a53564d4d2d53784f703743563539425a772d7a505067646e346a557756634a45315a7657515578776b6d794578676c4e714770304976544a5a616d574c49327a76595748384b332d735f3479737a63703272795449304871544f6161556f68724938504936465879386339505774426c7141566c555335697a7064634958445a71445976707252715a32395077306f2f636f64696e672d667265616b2e676966" alt="codeing Image"/>
-
-
-## 🌐 Socials:
-[![](https://visitcount.itsvg.in/api?id=Aravind101999&icon=6&color=0)](https://visitcount.itsvg.in)
-
-
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/__mr_calm__/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aravindhan-b-08a126220) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/https://www.reddit.com/user/HunterDowntown4055) 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
-
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat&logo=firebase) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=flat&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=flat&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=flat&logo=material-ui&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=flat&logo=redux&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=flat&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=flat&logo=SASS&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![Threejs](https://img.shields.io/badge/threejs-black?style=flat&logo=three.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=flat&logo=webpack&logoColor=black) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=flat&logo=yarn&logoColor=white) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=flat&logo=Amazon%20DynamoDB&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) 	![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=flat&logo=Adobe%20Lightroom&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Aravind101999&theme=jolly&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Aravind101999&theme=jolly&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aravind101999&theme=jolly&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Aravind101999&theme=dracula&no-frame=false&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
-
-
+</div>
 
 ---
+
+## 📊 Impact at a Glance
+
+| 🏥 Healthcare SaaS | 🛒 B2B E-Commerce | 📈 Editorial Growth | ⚡ Daily Scale |
+| :---: | :---: | :---: | :---: |
+| **185+** | **16,000+** | **+120%** | **50+ / day** |
+| Korean Clinic Websites | B2B Product SKUs | Organic Traffic Lift | NFL & MLB Articles |
+
+---
+
+## 💼 Experience Snapshot
+
+| Role | Company | Core Stack | Focus & Outcomes |
+| :--- | :--- | :--- | :--- |
+| **Marketing BI Analyst** | **CloudHospital Inc.** *(Seoul, South Korea)* | `SQL (MySQL)` · `Power BI` · `GSC / Bing / Naver / Yandex` | Power Query & Star Schema KPI dashboards, DAX/RLS consultation tracking (WhatsApp, LINE, WeChat, forms), SQL views/CTEs/window functions & AEO workflows across **185+ clinic websites** |
+| **Marketing Analyst** | **Horeca Store** *(Dubai, UAE · Remote)* | `Power BI` · `GA4 & GSC` · `Advanced Excel` | Integrated GA4 & GSC into Power BI Star Schema models to track traffic, user flow, CTR, and category KPIs across **16,000+ B2B products** |
+| **SEO & BI Analyst** | **Sportskeeda** *(Bengaluru, India)* | `Tableau` · `Semrush & GA` · `Advanced Excel` | Interactive Tableau dashboards (LODs, parameters, context filters, relationships) tracking **50+ daily NFL/MLB articles** and driving **+120% organic traffic growth** across 60+ priority pieces |
+
+---
+
+## 🛠️ Tech Stack & Analytics Toolkit
+
+### BI, Data & SQL
+<p>
+  <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Power_BI-DAX_%26_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-LOD_%26_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Excel-Advanced_Reporting-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+</p>
+
+### Analytics, SEO & AI Search (AEO/GEO)
+<p>
+  <img src="https://img.shields.io/badge/GA4-Web_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
+  <img src="https://img.shields.io/badge/Google_Search_Console-Indexing_%26_Regex-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="GSC" />
+  <img src="https://img.shields.io/badge/Semrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white" alt="Semrush" />
+  <img src="https://img.shields.io/badge/Ahrefs-1E56F5?style=for-the-badge" alt="Ahrefs" />
+  <img src="https://img.shields.io/badge/Screaming_Frog-00A859?style=for-the-badge" alt="Screaming Frog" />
+</p>
+
+### Web Engineering & Workflow Automation
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+---
+
+## 🌟 Featured Project
+
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **[`my_portfolio-`](https://github.com/Aravind101999/my_portfolio-)** | Modern Data Analyst, Marketing BI & SEO/AEO portfolio with live property previews (Horeca Store, Sportskeeda MLB & NFL), Netlify Forms lead-gated showcase, and full GSC/sitemap setup. | [Live Site](https://aravindhan-portfolio-b.netlify.app/) · [Source Code](https://github.com/Aravind101999/my_portfolio-) |
+
+---
+
+## 🎓 Education & Certification
+
+- **MBA / PGDM — Business Analysis** · SRM University, Chennai *(2025 · 89%)*
+- **B.Tech / B.E. — Mechanical Engineering** · Kingston Engineering College, Vellore *(2022 · 81%)*
+- **Full Stack Developer Program** · GUVI HCL Zen Class *(IIT Madras incubated · MERN Stack & SQL)*
+
+---
+
+## 📈 GitHub Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravind101999&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Aravindhan's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravind101999&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+
+📍 **Vellore, Tamil Nadu, India** · Open to **Remote / Bengaluru / Chennai**
+
+*Always happy to collaborate on BI dashboards, SQL reporting, analytics pipelines, and technical SEO / AEO-GEO.*
+
+</div>
