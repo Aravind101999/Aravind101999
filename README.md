@@ -103,7 +103,7 @@
 ## 📈 GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravind101999&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Aravindhan's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aravind101999&show_icons=true&theme=tokyonight&hide_border=true" alt="Aravindhan's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aravind101999&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
