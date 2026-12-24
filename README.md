@@ -2,7 +2,7 @@
 
 # Hi there, I'm Aravindhan B 👋
 
-### Data Analyst · Marketing BI · Technical SEO & AEO/GEO
+### Data Analyst · SQL, Power BI & Tableau · Web & Funnel Analytics
 
 *MBA in Business Analytics (89%) with 2+ years turning marketing, web, and inquiry funnel data into Power BI & Tableau KPI dashboards, SQL reporting workflows, and measurable organic growth.*
 
@@ -22,10 +22,7 @@
   <a href="https://www.canva.com/d/P83DTEgaCJjLgD3">
     <img src="https://img.shields.io/badge/Resume-Data_Analyst_(SQL_%7C_Power_BI_%7C_Tableau)-0F172A?style=flat-square" alt="Data Analyst Resume" />
   </a>
-  <a href="https://www.canva.com/d/xizSN3kwuLt8p0u">
-    <img src="https://img.shields.io/badge/Resume-Technical_SEO_%26_AEO%2FGEO-059669?style=flat-square" alt="SEO Resume" />
-  </a>
-  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%7C_Bengaluru_%7C_Chennai-16A34A?style=flat-square" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%7C_Open_to_Relocation-16A34A?style=flat-square" alt="Open to Work" />
 </p>
 
 </div>
@@ -45,9 +42,9 @@
 
 | Role | Company | Core Stack | Focus & Outcomes |
 | :--- | :--- | :--- | :--- |
-| **Data Analyst** | **CloudHospital Inc.** *(Seoul, South Korea)* | `SQL (MySQL)` · `Power BI` · `GSC / Bing / Naver / Yandex` | Power Query & Star Schema KPI dashboards, DAX/RLS patient-inquiry funnel tracking (WhatsApp, LINE, WeChat, forms), SQL views/CTEs/window functions, data reconciliation & AEO analysis across **185+ clinic websites** |
+| **Data Analyst** | **CloudHospital Inc.** *(Seoul, South Korea)* | `SQL (MySQL)` · `Power BI` · `GA4 / GTM` | Power Query & Star Schema KPI dashboards, raw GA4/GTM/Search Console exports consolidated with WhatsApp, LINE, WeChat, KakaoTalk, web chat & form logs, hospital tiers & MoM trends across **185+ clinic websites** |
 | **Marketing Analyst** | **Horeca Store** *(Dubai, UAE · Remote)* | `Power BI` · `GA4 & GSC` · `Advanced Excel` | Integrated GA4 & GSC into Power BI Star Schema models to track traffic, user flow, CTR, and category KPIs across **16,000+ B2B products** |
-| **SEO & BI Analyst** | **Sportskeeda** *(Bengaluru, India)* | `Tableau` · `Semrush & GA` · `Advanced Excel` | Interactive Tableau dashboards (LODs, parameters, context filters, relationships) tracking **50+ daily NFL/MLB articles** and driving **+120% organic traffic growth** across 60+ priority pieces |
+| **SEO & BI Analyst** | **Sportskeeda** *(Bengaluru, India)* | `Tableau` · `Semrush & GA` · `Advanced Excel` | Interactive Tableau dashboards (Relationships, filters, calculated fields & quick table calculations) tracking **50+ daily NFL/MLB articles** and driving **+120% organic traffic growth** across 60+ priority pieces |
 
 ---
 
@@ -111,8 +108,8 @@
 
 <div align="center">
 
-📍 **Vellore, Tamil Nadu, India** · Open to **Remote / Bengaluru / Chennai**
+📍 **Vellore, Tamil Nadu, India** · Open to **Remote / Relocation across India**
 
-*Always happy to collaborate on BI dashboards, SQL reporting, analytics pipelines, and technical SEO / AEO-GEO.*
+*Always happy to collaborate on BI dashboards, SQL reporting, analytics pipelines, and funnel analytics.*
 
 </div>
