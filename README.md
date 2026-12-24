@@ -43,7 +43,7 @@
 | Role | Company | Core Stack | Focus & Outcomes |
 | :--- | :--- | :--- | :--- |
 | **Data Analyst** | **CloudHospital Inc.** *(Seoul, South Korea)* | `SQL (MySQL)` · `Power BI` · `GA4 / GTM` | Power Query & Star Schema KPI dashboards, raw GA4/GTM/Search Console exports consolidated with WhatsApp, LINE, WeChat, KakaoTalk, web chat & form logs, hospital tiers & MoM trends across **185+ clinic websites** |
-| **Marketing Analyst** | **Horeca Store** *(Dubai, UAE · Remote)* | `Power BI` · `GA4 & GSC` · `Advanced Excel` | Integrated GA4 & GSC into Power BI Star Schema models to track traffic, user flow, CTR, and category KPIs across **16,000+ B2B products** |
+| **SEO & BI Analyst** | **Horeca Store** *(Dubai, UAE · Remote)* | `Power BI` · `GA4 & GSC` · `Advanced Excel` | Integrated GA4 & GSC into Power BI Star Schema models to track traffic, user flow, CTR, and category KPIs across **16,000+ B2B products** |
 | **SEO & BI Analyst** | **Sportskeeda** *(Bengaluru, India)* | `Tableau` · `Semrush & GA` · `Advanced Excel` | Interactive Tableau dashboards (Relationships, filters, calculated fields & quick table calculations) tracking **50+ daily NFL/MLB articles** and driving **+120% organic traffic growth** across 60+ priority pieces |
 
 ---
