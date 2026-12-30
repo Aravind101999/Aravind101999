@@ -2,98 +2,71 @@
 
 # Hi there, I'm Aravindhan B 👋
 
-### Data Analyst · SQL, Power BI & Tableau · Web & Funnel Analytics
+### Data Analyst · SQL (MySQL) · Power BI · Tableau · ETL & Star Schema
 
-*MBA in Business Analytics (89%) with 2+ years turning marketing, web, and inquiry funnel data into Power BI & Tableau KPI dashboards, SQL reporting workflows, and measurable organic growth.*
+*Data Analyst with an MBA in Business Analytics (89%) and 1.2 years of full-time experience building SQL ETL pipelines, Star Schema data models, and operational KPI dashboards across 185+ partner clinics.*
 
 <p>
   <a href="https://aravindhan-portfolio-b.netlify.app/">
-    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Site-2563EB?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Portfolio" />
+    <img src="https://img.shields.io/badge/Live_Portfolio-Visit_Site-C46D3B?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Portfolio" />
+  </a>
+  <a href="https://aravindhan-portfolio-b.netlify.app/Aravindhan_B_Data_Analyst_Resume.pdf">
+    <img src="https://img.shields.io/badge/Resume-Download_1--Page_PDF-0F172A?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume PDF" />
   </a>
   <a href="https://www.linkedin.com/in/aravindhan-b-08a126220">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:aravindbala101@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
 </p>
 
 <p>
-  <a href="https://www.canva.com/d/P83DTEgaCJjLgD3">
-    <img src="https://img.shields.io/badge/Resume-Data_Analyst_(SQL_%7C_Power_BI_%7C_Tableau)-0F172A?style=flat-square" alt="Data Analyst Resume" />
-  </a>
-  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%7C_Open_to_Relocation-16A34A?style=flat-square" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Experience-1.2_Years_(Oct_2025_–_Dec_2026)-16A34A?style=flat-square" alt="1.2 Years Experience" />
+  <img src="https://img.shields.io/badge/Open_to_Work-Remote_%7C_Open_to_Relocation-2563EB?style=flat-square" alt="Open to Work" />
 </p>
 
 </div>
 
 ---
 
-## 📊 Impact at a Glance
+## 📊 Snapshot
 
-| 🏥 Healthcare SaaS | 🛒 B2B E-Commerce | 📈 Editorial Growth | ⚡ Daily Scale |
+| Partner Clinics | Full-Time Tenure | Core Schema | Education |
 | :---: | :---: | :---: | :---: |
-| **185+** | **16,000+** | **+120%** | **50+ / day** |
-| Korean Clinic Websites | B2B Product SKUs | Organic Traffic Lift | NFL & MLB Articles |
+| **185+** | **1.2 Years** | **5 Tables** | **MBA (89%)** |
+| CH HealthTech Pvt Ltd | Oct 2025 – Dec 2026 | `dim_clinics` · `dim_date` · raw facts | Business Analytics · Dec 2024 |
 
 ---
 
-## 💼 Experience Snapshot
+## 💼 Experience
 
-| Role | Company | Core Stack | Focus & Outcomes |
+| Role | Company | Core Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| **Data Analyst** | **CloudHospital Inc.** *(Seoul, South Korea)* | `SQL (MySQL)` · `Power BI` · `GA4 / GTM` | Power Query & Star Schema KPI dashboards, raw GA4/GTM/Search Console exports consolidated with WhatsApp, LINE, WeChat, KakaoTalk, web chat & form logs, hospital tiers & MoM trends across **185+ clinic websites** |
-| **SEO & BI Analyst** | **Horeca Store** *(Dubai, UAE · Remote)* | `Power BI` · `GA4 & GSC` · `Advanced Excel` | Integrated GA4 & GSC into Power BI Star Schema models to track traffic, user flow, CTR, and category KPIs across **16,000+ B2B products** |
-| **SEO & BI Analyst** | **Sportskeeda** *(Bengaluru, India)* | `Tableau` · `Semrush & GA` · `Advanced Excel` | Interactive Tableau dashboards (Relationships, filters, calculated fields & quick table calculations) tracking **50+ daily NFL/MLB articles** and driving **+120% organic traffic growth** across 60+ priority pieces |
+| **Data Analyst** | **CH HealthTech Pvt Ltd** *(CloudHospital Inc. · Remote)* | `SQL (MySQL)` · `Power BI` · `Tableau` · `Jira` | Repeatable ETL pipeline (`UNION ALL`, `ROW_NUMBER()`, `LEFT JOIN` anti-joins, `COALESCE`/`NULLIF`), Star Schema modeling, Power BI & Tableau KPI dashboards, CTEs & `LAG()` MoM views, and Agile Jira delivery across **185+ partner clinics** |
 
 ---
 
-## 🛠️ Tech Stack & Analytics Toolkit
+## 🚀 Key Projects
 
-### BI, Data & SQL
+- **Multi-Source Clinic ETL & Reconciliation Pipeline** *(MySQL, Power Query, Power BI)* — Unified `raw_ga4_traffic`, `raw_inquiries_chat`, and `raw_inquiries_form` against `dim_clinics` and `dim_date` into validated reporting views; fed a Power BI Star Schema dashboard tracking clinic KPIs, tiering, and reconciliation counts.
+- **Partner Clinic Ordered Funnel, Cohort Retention & MoM Analytics** *(MySQL, Tableau)* — Built modular SQL CTEs and window-function views (`LAG()`, `RANK()`, `ROWS BETWEEN`) measuring step-by-step conversion, 30/60/90-day clinic retention, and Top-N specialty demand in Tableau dashboards.
+
+---
+
+## 🛠️ Tech Stack
+
 <p>
   <img src="https://img.shields.io/badge/SQL-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Power_BI-DAX_%26_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-LOD_%26_Dashboards-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Power_BI-Power_Query_%26_DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Tableau-Relationships_%26_KPIs-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau" />
   <img src="https://img.shields.io/badge/Excel-Advanced_Reporting-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Jira-Agile_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 </p>
-
-### Analytics, SEO & AI Search (AEO/GEO)
-<p>
-  <img src="https://img.shields.io/badge/GA4-Web_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
-  <img src="https://img.shields.io/badge/Google_Search_Console-Indexing_%26_Regex-458CF5?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="GSC" />
-  <img src="https://img.shields.io/badge/Semrush-FF642D?style=for-the-badge&logo=semrush&logoColor=white" alt="Semrush" />
-  <img src="https://img.shields.io/badge/Ahrefs-1E56F5?style=for-the-badge" alt="Ahrefs" />
-  <img src="https://img.shields.io/badge/Screaming_Frog-00A859?style=for-the-badge" alt="Screaming Frog" />
-</p>
-
-### Web Engineering & Workflow Automation
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
----
-
-## 🌟 Featured Project
-
-| Project | Description | Links |
-| :--- | :--- | :--- |
-| **[`my_portfolio-`](https://github.com/Aravind101999/my_portfolio-)** | Modern Data Analyst, Marketing BI & SEO/AEO portfolio with live property previews (Horeca Store, Sportskeeda MLB & NFL), Netlify Forms lead-gated showcase, and full GSC/sitemap setup. | [Live Site](https://aravindhan-portfolio-b.netlify.app/) · [Source Code](https://github.com/Aravind101999/my_portfolio-) |
 
 ---
 
 ## 🎓 Education & Certification
 
-- **MBA / PGDM — Business Analysis** · SRM University, Chennai *(2025 · 89%)*
-- **B.Tech / B.E. — Mechanical Engineering** · Kingston Engineering College, Vellore *(2022 · 81%)*
-- **Full Stack Developer Program** · GUVI HCL Zen Class *(IIT Madras incubated · MERN Stack & SQL)*
+- **MBA in Business Analytics** · SRM University, Chennai *(Dec 2024 · 89%)*
+- **Certification:** GUVI HCL Zen Class Full Stack Developer Program *(IIT Madras Incubated)*
 
 ---
 
@@ -108,8 +81,6 @@
 
 <div align="center">
 
-📍 **Vellore, Tamil Nadu, India** · Open to **Remote / Relocation across India**
-
-*Always happy to collaborate on BI dashboards, SQL reporting, analytics pipelines, and funnel analytics.*
+📍 **Vellore, Tamil Nadu, India** · Open to **Remote / Relocation across India** · [aravindbala101@gmail.com](mailto:aravindbala101@gmail.com)
 
 </div>
